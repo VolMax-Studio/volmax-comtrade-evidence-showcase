@@ -1,0 +1,443 @@
+{
+  "title": "When Is a Harmonic Measurement Meaningful? — numeric summary",
+  "status": "EXPLORATORY S0 — NOT INDEPENDENTLY REVIEWED",
+  "date": "2026-12-05",
+  "source_snapshot": "private VolMax workbench, frozen evidence reports (Nov 2026)",
+  "criterion": {
+    "steady_state_thd_f": "harmonic orders 2..15 relative to the fundamental, whole record",
+    "abstain_if": "per-cycle RMS spread > 8.0 % of the median cycle RMS (for the real record: total or AC-only), or any detected sag/swell on the channel",
+    "note": "ABSTAIN withholds a steady-state interpretation; it does not state that THD is undefined during transients."
+  },
+  "totals": {
+    "channels": 30,
+    "rms_parseval_pass": 30,
+    "thd_f_reported": 12,
+    "abstain_nonstationary": 18,
+    "synthetic_channels": 24,
+    "real_channels": 6
+  },
+  "records": [
+    {
+      "record": "PQM-11_VSD-HARMONICS",
+      "record_class": "synthetic",
+      "sampling_hz": 6400,
+      "duration_s": 1.2,
+      "samples": 7680,
+      "channels": [
+        {
+          "channel": "VA",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 5.51,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 6.43,
+          "thd_f_reference_abs_difference": 3.1086244689504383e-15
+        },
+        {
+          "channel": "VB",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.220397245456205e-16,
+          "cycle_rms_spread_pct": 5.3,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 6.44,
+          "thd_f_reference_abs_difference": 4.6629367034256575e-15
+        },
+        {
+          "channel": "VC",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 5.41,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 6.39,
+          "thd_f_reference_abs_difference": 2.0122792321330962e-15
+        },
+        {
+          "channel": "IA",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.3165543179233826e-16,
+          "cycle_rms_spread_pct": 5.39,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 23.39,
+          "thd_f_reference_abs_difference": 4.440892098500626e-15
+        },
+        {
+          "channel": "IB",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.3166221973846547e-16,
+          "cycle_rms_spread_pct": 5.4,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 23.39,
+          "thd_f_reference_abs_difference": 3.858025010572419e-15
+        },
+        {
+          "channel": "IC",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 3.9497327067152735e-16,
+          "cycle_rms_spread_pct": 5.3,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 23.39,
+          "thd_f_reference_abs_difference": 1.942890293094024e-16
+        }
+      ]
+    },
+    {
+      "record": "FDR-2214_AG-FAULT",
+      "record_class": "synthetic",
+      "sampling_hz": 4800,
+      "duration_s": 0.5,
+      "samples": 2400,
+      "status_events_ms_from_first_sample": {
+        "PROT PICKUP on": 160.0,
+        "52A TRIP": 195.0,
+        "PROT PICKUP off": 281.042
+      },
+      "channels": [
+        {
+          "channel": "VA",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 51.95,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "VB",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.9088504246346163e-16,
+          "cycle_rms_spread_pct": 8.76,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "VC",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.898709340456646e-16,
+          "cycle_rms_spread_pct": 6.01,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "thd_f_pct": 1.65,
+          "thd_f_reference_abs_difference": 3.95516952522712e-16
+        },
+        {
+          "channel": "IA",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 1485272.78,
+          "sag_events": 3,
+          "swell_events": 3,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IB",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 57400.9,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IC",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.7337263301992414e-16,
+          "cycle_rms_spread_pct": 54257.44,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        }
+      ]
+    },
+    {
+      "record": "PQM-07_SAG-68PCT",
+      "record_class": "synthetic",
+      "sampling_hz": 3200,
+      "duration_s": 0.85,
+      "samples": 2720,
+      "status_events_ms_from_first_sample": {
+        "PROT PICKUP on": 120.0,
+        "PROT PICKUP off": 420.0
+      },
+      "voltage_sag_min_rms_kV": {
+        "VA": 8.467,
+        "VB": 8.492,
+        "VC": 8.473
+      },
+      "voltage_pre_event_rms_kV": {
+        "VA": 13.007,
+        "VB": 13.102,
+        "VC": 13.093
+      },
+      "channels": [
+        {
+          "channel": "VA",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.5621558294758216e-16,
+          "cycle_rms_spread_pct": 32.09,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "VB",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 32.1,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "VC",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 3.122554296679867e-16,
+          "cycle_rms_spread_pct": 32.11,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IA",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 14.1,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IB",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 14.13,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IC",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 14.13,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        }
+      ]
+    },
+    {
+      "record": "PQM-22_MCC-SAG-865",
+      "record_class": "synthetic",
+      "sampling_hz": 3200,
+      "duration_s": 0.9,
+      "samples": 2880,
+      "status_events_ms_from_first_sample": {
+        "PROT PICKUP on": 205.0,
+        "PROT PICKUP off": 385.0
+      },
+      "voltage_sag_min_rms_kV": {
+        "VA": 0.1984,
+        "VB": 0.1988,
+        "VC": 0.1986
+      },
+      "voltage_pre_event_rms_kV": {
+        "VA": 0.235,
+        "VB": 0.2366,
+        "VC": 0.2364
+      },
+      "channels": [
+        {
+          "channel": "VA",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 13.76,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "VB",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.2339040438187418e-16,
+          "cycle_rms_spread_pct": 13.77,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "VC",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.233750388818047e-16,
+          "cycle_rms_spread_pct": 13.73,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IA",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 226.49,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IB",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 248.85,
+          "sag_events": 2,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        },
+        {
+          "channel": "IC",
+          "declared_unit": "A",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 173.64,
+          "sag_events": 1,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary"
+        }
+      ]
+    },
+    {
+      "record": "OscGrid-401eab5ab369f230eee264121df0d6eb",
+      "record_class": "real_anonymized",
+      "sampling_hz": 4000,
+      "duration_s": 0.5,
+      "samples": 2000,
+      "sample_format": "FLOAT32 min-max normalized to [0, 4096]",
+      "calibration": "not established",
+      "channels": [
+        {
+          "channel": "I | Bus-1 | phase: A",
+          "declared_unit": "kA",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 0.85,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "ac_only_cycle_rms_spread_pct": 0.85,
+          "thd_f_pct": 1.51,
+          "thd_f_reference_abs_difference": 1.4779844015322396e-15,
+          "boundary_touch_samples": 8,
+          "max_consecutive_boundary_run": 1
+        },
+        {
+          "channel": "I | Bus-1 | phase: B",
+          "declared_unit": "kA",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 9.47,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "abstain_nonstationary",
+          "ac_only_cycle_rms_spread_pct": 18.41,
+          "boundary_touch_samples": 2,
+          "max_consecutive_boundary_run": 1
+        },
+        {
+          "channel": "I | Bus-1 | phase: C",
+          "declared_unit": "kA",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.8892748533902479e-16,
+          "cycle_rms_spread_pct": 2.53,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "ac_only_cycle_rms_spread_pct": 3.69,
+          "thd_f_pct": 4.18,
+          "thd_f_reference_abs_difference": 1.4155343563970746e-15,
+          "boundary_touch_samples": 5,
+          "max_consecutive_boundary_run": 1
+        },
+        {
+          "channel": "U | BusBar-1 | phase: A",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 1.33,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "ac_only_cycle_rms_spread_pct": 1.34,
+          "thd_f_pct": 0.24,
+          "thd_f_reference_abs_difference": 2.2898349882893854e-16,
+          "boundary_touch_samples": 98,
+          "max_consecutive_boundary_run": 2
+        },
+        {
+          "channel": "U | BusBar-1 | phase: B",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 0.0,
+          "cycle_rms_spread_pct": 2.01,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "ac_only_cycle_rms_spread_pct": 1.99,
+          "thd_f_pct": 0.23,
+          "thd_f_reference_abs_difference": 5.898059818321144e-17,
+          "boundary_touch_samples": 26,
+          "max_consecutive_boundary_run": 1
+        },
+        {
+          "channel": "U | BusBar-1 | phase: C",
+          "declared_unit": "kV",
+          "rms_parseval_cross_check": "pass",
+          "parseval_relative_difference": 1.8681067933646254e-16,
+          "cycle_rms_spread_pct": 1.4,
+          "sag_events": 0,
+          "swell_events": 0,
+          "steady_state_thd_f": "reported",
+          "ac_only_cycle_rms_spread_pct": 1.35,
+          "thd_f_pct": 0.18,
+          "thd_f_reference_abs_difference": 3.859759734048396e-17,
+          "boundary_touch_samples": 50,
+          "max_consecutive_boundary_run": 1
+        }
+      ]
+    }
+  ]
+}
